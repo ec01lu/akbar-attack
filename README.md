@@ -1,4 +1,4 @@
-# Akbar Attack: Iranian Invasion
+# Akbar Attack
 
 A browser-based, single-player tactical FPS. Three operations, five primaries, two sidearms,
 survival crafting and a scoped sniper — all running on Three.js + TypeScript + Vite with no
